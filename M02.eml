@@ -1,0 +1,26 @@
+From: Corporate Payroll <payroll@corp.test>
+To: anita@corp.test
+Reply-To: settle@payroll-help.test
+Date: Thu, 10 Dec 2026 09:01:00 +0000
+Message-ID: <M02@gateway.test>
+Authentication-Results: gateway.test; spf=fail; dkim=fail; dmarc=fail
+Subject: Final notice - salary withheld
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5195416609209424992=="
+
+--===============5195416609209424992==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Review the attached salary update immediately. Reply with your bank details w=
+ithin 30 minutes or your pay will be delayed.
+
+--===============5195416609209424992==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="SalaryUpdate.txt"
+MIME-Version: 1.0
+
+SW5lcnQgU09DIHRyYWluaW5nIHNhbXBsZS4gTm8gc2NyaXB0cyBvciBtYWNyb3MuCg==
+
+--===============5195416609209424992==--

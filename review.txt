@@ -1,0 +1,18 @@
+M01 | Payslip available
+From domain: corp.test | Reply domain: corp.test | Mismatch: False
+SPF=pass DKIM=pass DMARC=pass
+Request: Open the payroll portal from your usual bookmark. No email reply needed.
+Attachments: [] 
+
+M02 | Final notice - salary withheld
+From domain: corp.test | Reply domain: payroll-help.test | Mismatch: True
+SPF=fail DKIM=fail DMARC=fail
+Request: Review the attached salary update immediately. Reply with your bank details within 30 minutes or your pay will be delayed.
+Attachments: ['SalaryUpdate.txt'] 
+
+M03 | Confirm your benefits
+From domain: benefits-vendor.test | Reply domain: benefits-vendor.test | Mismatch: False
+SPF=pass DKIM=pass DMARC=pass
+Request: Sign in through benefits-vendor.test to renew your cover. Deadline today.
+Attachments: [] 
+
